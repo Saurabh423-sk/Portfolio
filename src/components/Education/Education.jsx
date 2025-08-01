@@ -50,7 +50,7 @@ const Education = () => {
 
       <div className="relative">
        
-        <div className="absolute sm:left-1/2 left-0 transform -translate-x-1/2 sm:-translate-x-0 w-1 bg-white h-full"></div>
+        <div className="absolute sm:left-1/2 left-0 transform -translate-x-1/2 sm:-translate-x-0 w-1 bg-white h-full hidden md:flex"></div>
 
         
         {education.map((edu, index) => (
